@@ -6,6 +6,12 @@ A partir da versão 3.4.0, abra **Ajustes → Atualizações** para verificar, b
 
 Cada release inclui o APK assinado, o código-fonte correspondente e os hashes SHA-256. A release estável mais recente inclui o catálogo lido pelo aplicativo.
 
+## Slasher 4.1.1
+
+O tema escuro volta ao preto, com barras e janelas translúcidas. O player volta a usar a capa desfocada no fundo e distingue a repetição da faixa atual da repetição da fila. As recomendações consideram gênero, artista, favoritas e histórico, e evitam algumas cópias da mesma gravação. A versão também inclui os mixes por estilo, o perfil e os recursos de amizade da 4.1.
+
+A versão usa a API 4 do servidor Slasher. Atualize pelo próprio app ou instale o APK sobre a versão pública anterior. [Notas da versão](https://github.com/XxThe-CryomancerxX/slasher-android/blob/v4.1.1/CHANGELOG.md#411)
+
 ## Slasher 4.1
 
 O changelog descreve os mixes por estilo, a área de amigos, o mix em dupla e a nova interface. Perfis e amizades precisam do servidor de contas com API 4. [Changelog da 4.1](https://github.com/XxThe-CryomancerxX/slasher-android/blob/77ffbd374610e46f0a0a3cfc075ceb34b8e34968/CHANGELOG.md#41) · [Guia do servidor](https://github.com/XxThe-CryomancerxX/slasher-android/blob/77ffbd374610e46f0a0a3cfc075ceb34b8e34968/docs/PYTHONANYWHERE-SETUP.md#enable-the-slasher-41-profile-and-friends)
