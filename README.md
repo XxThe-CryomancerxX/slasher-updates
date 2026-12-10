@@ -6,6 +6,12 @@ A partir da versão 3.4.0, abra **Ajustes → Atualizações** para verificar, b
 
 Cada release inclui o APK assinado, o código-fonte correspondente e os hashes SHA-256. A release estável mais recente inclui o catálogo lido pelo aplicativo.
 
+## Slasher 4.2
+
+Nova interface com navegação flutuante, painéis de vidro fosco e mais destaque para as capas. O player de música ganhou uma área própria para os controles. No player de vídeo, os painéis usam um quadro desfocado quando o Android disponibiliza a imagem.
+
+Atualize pelo app ou instale o APK sobre a versão pública existente. A versão usa a mesma conta e a biblioteca já sincronizada. [Notas da versão](https://github.com/XxThe-CryomancerxX/slasher-android/blob/v4.2/CHANGELOG.md#42)
+
 ## Slasher 4.1.1
 
 O tema escuro volta ao preto, com barras e janelas translúcidas. O player volta a usar a capa desfocada no fundo e distingue a repetição da faixa atual da repetição da fila. As recomendações consideram gênero, artista, favoritas e histórico, e evitam algumas cópias da mesma gravação. A versão também inclui os mixes por estilo, o perfil e os recursos de amizade da 4.1.
