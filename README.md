@@ -6,6 +6,12 @@ A partir da versão 3.4.0, abra **Ajustes → Atualizações** para verificar, b
 
 Cada release inclui o APK assinado, o código-fonte correspondente e os hashes SHA-256. A release estável mais recente inclui o catálogo lido pelo aplicativo.
 
+## Slasher 4.2.1
+
+Abra **Vídeos → Descobrir** para pesquisar vídeos do YouTube. Toque em **Assistir** para reproduzir online no player. **Baixar** continua como opção separada, e **Salvos** abre a biblioteca de vídeos.
+
+Instale sobre a versão 4.2 pelo menu **Ajustes → Atualizações → Verificar** ou pelo APK da release. [Notas da versão](https://github.com/XxThe-CryomancerxX/slasher-android/blob/1c244f919fdcc253f42275a6c6b732263f576b6b/CHANGELOG.md#421)
+
 ## Slasher 4.2
 
 Nova interface com navegação flutuante, painéis de vidro fosco e mais destaque para as capas. O player de música ganhou uma área própria para os controles. No player de vídeo, os painéis usam um quadro desfocado quando o Android disponibiliza a imagem.
